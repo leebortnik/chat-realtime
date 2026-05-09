@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="login-container">
+      <form id="login-form" class="login-form">
+        <h2>Entrar no chat</h2>
+
+        <label for="username">Nome de usuário:</label>
+
+        <input
+          type="text"
+          id="username"
+          placeholder="Digite seu nome"
+          required
+        />
+
+        <button type="submit">Entrar</button>
+      </form>
+    </div>
+
+    <script>
+      document
+        .getElementById("login-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const username = document.getElementById("username").value.trim();
+
+          if (!username) return;
+
+          window.location.href = `chat.html?username=${encodeURIComponent(
+            username
+          )}`;
+        });
+    </script>
+  </body>
+</html>

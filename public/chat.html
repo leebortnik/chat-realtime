@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="chat-container">
+
+  <div class="chat-header">
+    <div class="online-status">
+      <span class="online-dot"></span>
+      <span id="online-count">0 online</span>
+    </div>
+  </div>
+
+  <ul id="chat" class="chat-messages"></ul>
+
+
+      <form id="form" class="chat-form">
+        <input
+          id="input"
+          autocomplete="off"
+          placeholder="Digite sua mensagem..."
+        />
+
+        <button>Enviar</button>
+      </form>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="/services/chat/chat.js"></script>
+  </body>
+</html>
